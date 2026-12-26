@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+body{@apply bg-steel-100 text-steel-900 dark:bg-steel-950 dark:text-steel-100}
+html.dark{color-scheme:dark}
+td,th{@apply px-2}
+}
+@layer components {
+.card{@apply rounded-xl bg-white dark:bg-steel-900 border border-steel-200 dark:border-steel-800 p-5 shadow-sm}
+.input{@apply rounded-lg bg-white dark:bg-steel-950 w-full border border-steel-300 dark:border-steel-700 py-2 px-3 text-sm}
+.btn,.btn-ghost,.btn-primary{@apply rounded-lg inline-flex items-center gap-2 justify-center px-4 py-2.5 text-sm font-semibold disabled:opacity-40}
+.btn-primary{@apply bg-hazard text-steel-950 hover:bg-amber-300}
+.btn-ghost{@apply bg-steel-100 dark:bg-steel-800 hover:brightness-110}
+}
