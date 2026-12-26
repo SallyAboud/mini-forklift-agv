@@ -1,10 +1,14 @@
-# Mini Forklift AGV
+"# Mini Forklift AGV
 
 A small robot that finds a colored box with a camera, drives to it, grips it and delivers it along a route chosen by color.
 
-![Vehicle approaching a box](docs/images/vehicle.png)
+[![The robot picks up the red box, delivers it and drives back](docs/images/demo.gif)](docs/AGV-demo.mp4)
+
+*Full delivery of the red box, shown at 2x speed. [Watch the full video](docs/AGV-demo.mp4).*
 
 ## How it works
+
+![Vehicle approaching a box](docs/images/vehicle.png)
 
 1. **Look.** The ESP32-CAM takes a photo and finds the box by color.
 2. **Aim.** It turns toward the box by at most 12°, then looks again.
@@ -61,8 +65,8 @@ The physical power switch is the only emergency stop. Test with the wheels raise
 
 - The wheels have no encoders, so delivery distances are timed and need calibration.
 - The robot does not check whether the box is really held.
-- Detection uses color and shape, so keep other objects of the same color out of view.
-
+- Detection uses color and shape, so keep other objects of the same color out of view."
+  
 ## Team
 
 - Sally Aboud
