@@ -1,4 +1,4 @@
-"# Mini Forklift AGV
+# Mini Forklift AGV
 
 A small robot that finds a colored box with a camera, drives to it, grips it and delivers it along a route chosen by color.
 
@@ -65,7 +65,7 @@ The physical power switch is the only emergency stop. Test with the wheels raise
 
 - The wheels have no encoders, so delivery distances are timed and need calibration.
 - The robot does not check whether the box is really held.
-- Detection uses color and shape, so keep other objects of the same color out of view."
+- Detection uses color and shape, so keep other objects of the same color out of view.
   
 ## Team
 
